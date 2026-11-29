@@ -15,6 +15,6 @@ description: Check whether IP addresses belong to a VPN, a residential, datacent
    - Where you passed a user agent, say what `user_agent.agent` claims and its `verdict`: `verified` is that crawler for real, `spoofed` a client forging its agent. A result without `user_agent` did not check the agent: on a plan without it, say so rather than calling the agent genuine.
    - Several: a table of address, what it is (VPN, residential proxy, Tor and so on, or nothing found), provider, and notes, with flagged addresses first, then one line counting each category.
    - Quote raw JSON only when asked.
-6. If `lookup_ips` returns an error in place of a result for an address, show it in that row and keep the rest. If a call is refused with `unauthorized`, the connection needs signing in again. If it is refused for going over the plan's allowance, check `my_entitlement` and say when it resets.
+6. If `lookup_ips` returns an error in place of a result for an address, show it in that row and keep the rest. If a call is refused with `unauthorized`, the connection needs signing in again. `quota_exceeded` means the organization's lookups with every field are used: say so, report any `result` the error still carries as the basics, read with its `coverage` as in step 3, and check `my_entitlement` for when they reset.
 
 A positive answer describes the network the address belongs to, not the intent of the person using it. Leave judgement about what to do with a flagged user to the person asking, unless they ask for it; the `review-traffic` skill covers that case.
