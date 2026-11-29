@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.5.2 - 2026-11-29
+
+### Fixes
+
+- check-ips and review-traffic: what a quota_exceeded lookup still holds ([`fdf82d7`](https://github.com/vpndetection-io/claude-plugin/commit/fdf82d7f2b3aa2c77d1e70e5ec6545a950b759f4))
+
 ## 1.5.1 - 2026-11-27
 
 ### Fixes
