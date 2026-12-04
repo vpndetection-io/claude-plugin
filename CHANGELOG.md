@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.5.3 - 2026-12-04
+
+### Fixes
+
+- check-ips, review-traffic and the README: the free plan's quota ([`831b4b3`](https://github.com/vpndetection-io/claude-plugin/commit/831b4b370f9348518119c079865f4c8e31d7f9f1))
+
 ## 1.5.2 - 2026-11-29
 
 ### Fixes
