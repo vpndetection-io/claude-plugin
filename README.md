@@ -18,7 +18,7 @@ In Claude Code:
 /plugin install vpndetection@vpndetection
 ```
 
-The first time a tool runs, you'll be asked to sign in with your VPNDetection account and pick the API key Claude should use. Claude never sees the key: our MCP server uses it on your behalf, and requests count against that key's plan like any other API call. The database tools need a key with the `db.download` scope, which your organization's `Default` key has. You need a VPNDetection account for this, but no paid plan: on the free plan, your organization's first lookups each UTC day return every field, and the rest return the basics, `ip` with Tor and relay detection, whether it is anycast, its reverse DNS name, where the address is and the network that announces it.
+The first time a tool runs, you'll be asked to sign in with your VPNDetection account and pick the API key Claude should use. Claude never sees the key: our MCP server uses it on your behalf, and requests count against that key's plan like any other API call. The database tools need a key with the `db.download` scope, which your organization's `Default` key has. You need a VPNDetection account for this, but no paid plan: on the free plan, a lookup tells you whether the address is a VPN, a Tor node or a privacy relay, whether it is anycast, its reverse DNS name, its country and the network that announces it, on your organization's quota. Past the quota, lookups are refused until it resets, and a paid plan adds the proxy, hosting, bot and other detections.
 
 To disconnect Claude, remove it under Connected applications at https://app.vpndetection.io/settings/account/sessions. Access ends within about a minute.
 
