@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.6.0 - 2026-12-05
+
+### Features
+
+- check-ips, review-traffic and the listing: ISP proxies ([`47f8818`](https://github.com/vpndetection-io/claude-plugin/commit/47f8818eae0943bb855fc5df3275bc4867cdef58))
+
 ## 1.5.3 - 2026-12-04
 
 ### Fixes
