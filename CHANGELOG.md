@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.6.2 - 2026-12-21
+
+### Fixes
+
+- Link the Claude page as the homepage and documentation ([`e24f3b1`](https://github.com/vpndetection-io/claude-plugin/commit/e24f3b10ed4a3c915a30faa57267e0a68935f2b4))
+
 ## 1.6.1 - 2026-12-21
 
 ### Fixes
