@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.6.1 - 2026-12-21
+
+### Fixes
+
+- review-traffic: what each ISP proxy confidence means, medium included ([`5771428`](https://github.com/vpndetection-io/claude-plugin/commit/57714280066369917a7cadcb9f33405076632dd5))
+
 ## 1.6.0 - 2026-12-05
 
 ### Features
